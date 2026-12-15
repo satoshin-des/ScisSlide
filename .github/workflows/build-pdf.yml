@@ -3,7 +3,13 @@ name: Build Typst PDF
 on:
   push:
     branches: [ main ]
-  workflow_dispatch: # GitHub画面から手動実行もできるようにする
+    paths:
+      - '**.typ'
+      - '.github/workflows/build-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -23,8 +29,9 @@ jobs:
       - name: Compile PDF
         run: typst compile slide.typ slide.pdf
 
-      - name: Upload PDF
-        uses: actions/upload-artifact@v7
-        with:
-          name: slide-pdf
-          path: slide.pdf
+      - name: Commit and push PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add slide.pdf
+          git diff --cached --quiet || (git commit -m "docs: update slide.pdf" && git push)
