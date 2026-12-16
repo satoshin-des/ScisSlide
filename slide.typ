@@ -30,17 +30,7 @@
   - 格子暗号の安全性評価には，格子問題の求解困難性評価が必要
 - *基底簡約は格子問題の求解に必須の技術*
 - ModuleLWE格子は回転構造をもっている
-    - 現在使用されているBKZやその改良は回転構造を無視して
-    \begin{itemize}
-        \item LLL~\cite{LLL82} $\rightsquigarrow$ 格子次元に関して多項式時間計算量
-        \item BKZ~\cite{SE94}やその改良$\rightsquigarrow$ ブロックサイズに関して指数時間計算量 \\
-        \begin{itemize}
-            \item BKZは強力な基底簡約アルゴリズムで，安全性解析における標準ツール
-            \item LLLと異なり，BKZの停止性は理論的には保証されてない
-            \item 実用上，\uline{実行時間}や\uline{繰り返し（ツアー）回数}に上限を設けて\alert{強制停止} \\
-            (\texttt{fplll}\cite{fpylll}内のBKZオプションとして\texttt{max\_time}や\texttt{max\_loops}がある)
-        \end{itemize}
-        \item PotBKZ\cite{SY25}$\rightsquigarrow$SCIS2025で提案．ポテンシャルを減少させることで多項式回で停止
+    - 現在使用されているBKZやその改良は回転構造を無視して、"通常"の格子として扱っている
 
 = セクション1
 
