@@ -64,6 +64,8 @@ Regev @Regev05 により提案
 
 #strong[LWE問題]：$m$組$(bold(a)_1, t_1),dots, (bold(a)_m, t_m)$が与えられたとき，秘密ベクトル$\bm{s}$を求めよ
 
+- #underline[#strong[解法]]
+$ mat(q bold(E)) $
 
 
 = 参考文献
