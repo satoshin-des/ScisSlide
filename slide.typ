@@ -57,7 +57,7 @@ $ op("vol")(L)=product_(i=1)^n norm(bold(b)_i^star.op) $
 
 == LWE
 
-- Regev @Regev06により提案
+- Regev @Regev06 により提案
 - $n,m$：正整数，$q ≥ 3$：素数，$χ$：$ZZ$上の誤差分布
 - $s ∈ FF_q^n$：秘密ベクトル（fixed）
 - $bold(a)_i ∈ FF_q^n,e_i ∈ ZZ$：一様ランダム
