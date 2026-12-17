@@ -38,12 +38,12 @@
   - 目標ベクトル$bold(t)$を回転させる
   - 回転させた目標ベクトルに対して最近平面法を行う
   - $bold(t)$との誤差が最小のベクトルを採用する
-- #underline[#strong[回転構造を利用するBKZの変種の提案]]
+- #underline[#strong[回転構造を利用するBKZ @SE94 の変種の提案]]
   - 局所射影ブロック格子上の最短ベクトルを挿入する操作
     - RotBabaiでより短いベクトルを探索
     - 挿入位置をより前部にできる
 - #underline[#strong[実験比較]]
-  - テストケースとしてKyber-challengeを採用
+  - テストケースとしてKyber-challenge @bochum-challenges を採用
   - 通常のBKZとブロックサイズやツアー数などを比較
 
 = セクション1
