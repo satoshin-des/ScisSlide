@@ -46,7 +46,7 @@
   - テストケースとしてKyber-challenge @bochum-challenges を採用
   - 通常のBKZとブロックサイズやツアー数などを比較
 
-= セクション1
+= 準備
 
 == 数学的準備
 
@@ -54,6 +54,20 @@
 - 格子$L$の*体積*を
 $ op("vol")(L)=product_(i=1)^n norm(bold(b)_i^star.op) $
 と表し，これは基底にとり方によらない
+
+== LWE
+
+- Regev @Regev06により提案
+- $n,m$：正整数，$q ≥ 3$：素数，$χ$：$ZZ$上の誤差分布
+- $s ∈ FF_q^n$：秘密ベクトル（fixed）
+- $bold(a)_i ∈ FF_q^n,e_i ∈ ZZ$：一様ランダム
+- $bold(s)∈FF_q^n$：秘密ベクトル（fixed）
+- $t_i≡chevron.l bold(a_i), bold(s)cm.r+e_i op("mod") q$
+  \[
+    (1\le i\le m)
+  \]
+  とする．
+  $m$個の組$(\bm{a}_1, t_1),\ldots, (\bm{a}_m, t_m)$が与えられたとき，秘密ベクトル$\bm{s}$を求めよ． 
 
 = 参考文献
 
