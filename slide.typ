@@ -62,12 +62,8 @@ $ op("vol")(L)=product_(i=1)^n norm(bold(b)_i^star.op) $
 - $s ∈ FF_q^n$：秘密ベクトル（fixed）
 - $bold(a)_i ∈ FF_q^n,e_i ∈ ZZ$：一様ランダム
 - $bold(s)∈FF_q^n$：秘密ベクトル（fixed）
-- $t_i≡chevron.l bold(a_i), bold(s)cm.r+e_i op("mod") q$
-  \[
-    (1\le i\le m)
-  \]
-  とする．
-  $m$個の組$(\bm{a}_1, t_1),\ldots, (\bm{a}_m, t_m)$が与えられたとき，秘密ベクトル$\bm{s}$を求めよ． 
+- $t_i≡chevron.l bold(a_i), bold(s)cm.r+e_i op("mod") q (1≤i≤m)$
+  $m$個の組$(bold(a)_1, t_1),dots, (bold(a)_m, t_m)$が与えられたとき，秘密ベクトル$\bm{s}$を求めよ． 
 
 = 参考文献
 
