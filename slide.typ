@@ -34,7 +34,7 @@
 
 == 研究の目的
 
-- #underline[#strong[Babaiの最近平面法を改良]]
+- #underline[#strong[Babaiの最近平面法 @Babai86 を改良]]
   - 目標ベクトル$bold(t)$を回転させる
   - 回転させた目標ベクトルに対して最近平面法を行う
   - $bold(t)$との誤差が最小のベクトルを採用する
@@ -54,3 +54,9 @@
 - 格子$L$の*体積*を
 $ op("vol")(L)=product_(i=1)^n norm(bold(b)_i^star.op) $
 と表し，これは基底にとり方によらない
+
+= 参考文献
+
+== 参考文献
+
+#bibliography("ref.bib", style: "ieee")
