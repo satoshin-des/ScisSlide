@@ -17,7 +17,7 @@
   ),
 )
 
-#set text(font: ("Arial", "BIZ UDPGothic"), lang: "ja", size: 16pt)
+#set text(font: ("Arial", "BIZ UDPGothic"), lang: "ja", size: 18pt)
 
 #title-slide()
 
