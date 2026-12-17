@@ -65,7 +65,7 @@ Regev @Regev05 により提案
 #strong[LWE問題]：$m$組$(bold(a)_1, t_1),dots, (bold(a)_m, t_m)$が与えられたとき，秘密ベクトル$\bm{s}$を求めよ
 
 - #underline[#strong[解法]]
-$ mat(q bold(E)) $
+$ mat(q bold(E), bold(O)_(m,n), bold(0)_m^T; bold(A),bold(E)_n,bold(0_n^T);-bold(t),bold(0)_n,1) $の行ベクトルの張る格子の最短ベクトル$→(-bold(e),bold(s),1)$
 
 
 = 参考文献
