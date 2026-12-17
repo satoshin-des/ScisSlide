@@ -59,11 +59,12 @@ $ op("vol")(L)=product_(i=1)^n norm(bold(b)_i^star.op) $
 
 Regev @Regev05 により提案
 - $n,m$：正整数，$q ≥ 3$：素数，$χ$：$ZZ$上の誤差分布
-- $s ∈ FF_q^n$：秘密ベクトル（fixed）
-- $bold(a)_i ∈ FF_q^n,e_i ∈ ZZ$：一様ランダム
-- $bold(s)∈FF_q^n$：秘密ベクトル（fixed）
+- $s ∈ FF_q^n$：秘密ベクトル（fixed），$bold(a)_i ∈ FF_q^n,e_i ∈ ZZ$：一様ランダム，$bold(s)∈FF_q^n$：秘密ベクトル（fixed）
 - $t_i≡chevron.l bold(a_i), bold(s)chevron.r+e_i op("mod") q (1≤i≤m)$
-  $m$個の組$(bold(a)_1, t_1),dots, (bold(a)_m, t_m)$が与えられたとき，秘密ベクトル$\bm{s}$を求めよ． 
+
+#strong[LWE問題]：$m$組$(bold(a)_1, t_1),dots, (bold(a)_m, t_m)$が与えられたとき，秘密ベクトル$\bm{s}$を求めよ
+
+
 
 = 参考文献
 
