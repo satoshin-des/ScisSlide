@@ -109,7 +109,7 @@
 
 Module-LWE問題 @LS15 $→$LWE問題の変種
 - $k,n∈ ZZ_(>0),n:$2冪, $q ≡ 1 op("mod") n$：奇素数
-- $R_x:=ZZ [X] slash chevron.l X^n+1 chevron.r$，$R_(n,q):= R_n slash qR_n ≈ FF_q [X] slash chevron.l X^n+1 chevron.r$
+- $R_x:=ZZ [X] slash chevron.l X^n+1 chevron.r$，$R_(n,q):= R_n slash q R_n ≈ FF_q [X] slash chevron.l X^n+1 chevron.r$
 - $χ$：$FF_q$上の誤差分布
 - $vec(s_1(X), dots, s_k(X))∈ R_n^k$：fixed
 - $vec(a_(1,j) (X), dots, a_(k,j) (X))←R_(n,q)^k$
