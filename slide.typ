@@ -51,7 +51,7 @@
 == 数学的準備
 
 - 一次独立な$bold(b)_1, dots, bold(b)_d$の整数係数の一次結合全体$ L=cal(L)(bold(b)_1,dots,bold(b)_d)=lr(brace.l sum_(i=1)^d a_i bold(b)_i mid(|) a_i in ZZ brace.r) $を*格子*，$bold(b)_1,dots,bold(b)_d$を*基底*，$d$を*次元*と呼ぶ$ bold(b)_star.op :=bold(b)_1, bold(b)_i^star.op :=bold(b)_i-sum_(j=1)^(i-1)μ_(i,j)bold(b)_j^star.op, μ_(i, j) =　(chevron.l bold(b)_i, bold(b)_j^star.op chevron.r)/ norm(bold(b)_j^star.op)^2 $で定義される$bold(b)_1^star.op,dots,bold(b)_n^star.op$を*GSOベクトル*，$μ=(μ_(i, j))$を*GSO係数行列*と呼ぶ
-- 格子$L$の*体積*を
+- 格子$L$の#strong[体積]を
 $ op("vol")(L)=product_(i=1)^n norm(bold(b)_i^star.op) $
 と表し，これは基底にとり方によらない
 
@@ -62,7 +62,7 @@ Regev @Regev05 により提案
 - $s ∈ FF_q^n$：秘密ベクトル（fixed），$bold(a)_i ∈ FF_q^n,e_i ∈ ZZ$：一様ランダム，$bold(s)∈FF_q^n$：秘密ベクトル（fixed）
 - $t_i≡chevron.l bold(a_i), bold(s)chevron.r+e_i op("mod") q (1≤i≤m)$
 
-#strong[LWE問題]：$m$組$(bold(a)_1, t_1),dots, (bold(a)_m, t_m)$が与えられたとき，秘密ベクトル$\bm{s}$を求めよ
+#strong[LWE問題]：$m$組$(bold(a)_1, t_1),dots, (bold(a)_m, t_m)$が与えられたとき，秘密ベクトル$bold(s)$を求めよ
 
 - #underline[#strong[解法]]
 $ mat(q bold(E), bold(O)_(m,n), bold(0)_m^T; bold(A),bold(E)_n,bold(0_n^T);-bold(t),bold(0)_n,1) $の行ベクトルの張る格子の最短ベクトル$→(-bold(e),bold(s),1)$
