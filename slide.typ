@@ -2,7 +2,7 @@
 #import themes.university: *
 
 #show: university-theme.with(
-  aspect-ratio: "16-9",
+  aspect-ratio: "4-3",
   config-colors(
     primary: rgb("#3333b3"),     // Beamerデフォルトに近い青紫
     secondary: rgb("#6666cc"),   // フッター中央などの中間色
