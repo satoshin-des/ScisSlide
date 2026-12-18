@@ -122,7 +122,7 @@
 
 - #underline[#strong[解法]]
 
-  $bold(t)≡bold(sA)+bold(e)$
+  $bold(t)≡bold(s A)+bold(e)$
 ]
 
 = 参考文献
