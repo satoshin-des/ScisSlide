@@ -107,7 +107,7 @@
 
 == ModuleLWE
 
-#fit-to-pag[
+#fit-to-page[
 Module-LWE @LS15 $→$LWE問題の変種
 
 - $k,n∈ ZZ_(>0),n:$2冪, $q ≡ 1 op("mod") n$：奇素数
