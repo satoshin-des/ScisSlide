@@ -119,6 +119,10 @@
   - $t_j (X) ≡ sum_(i=1)^k s_i (X) a_(i,j) (X) op("mod") q$
 
   #strong[ModuleLWE問題]：$m$組$(a_(1,1) (X), dots, a_(k, 1) (X), t_1 (X))$，$dots$，$(a_(1, m) (X), dots, a_(k, m) (X), t_m(X))$が与えられたとき，秘密ベクトル$(s_1 (X),dots,s_k (X))$を求めよ
+
+- #underline[#strong[解法]]
+
+  $bold(t)≡bold(sA)+bold(e)$
 ]
 
 = 参考文献
