@@ -107,7 +107,9 @@
 
 == ModuleLWE
 
-Module-LWE問題 @LS15 $→$LWE問題の変種
+#fit-to-pag[
+Module-LWE @LS15 $→$LWE問題の変種
+
 - $k,n∈ ZZ_(>0),n:$2冪, $q ≡ 1 op("mod") n$：奇素数
 - $R_x:=ZZ [X] slash chevron.l X^n+1 chevron.r$，$R_(n,q):= R_n slash q R_n ≈ FF_q [X] slash chevron.l X^n+1 chevron.r$
 - $χ$：$FF_q$上の誤差分布
@@ -117,6 +119,7 @@ Module-LWE問題 @LS15 $→$LWE問題の変種
 $ t_j (X) ≡ sum_(i=1)^k s_i (X) a_(i,j) (X) op("mod") q $ 
 
 $m$組$(a_(1,1) (X), dots, a_(k, 1) (X), t_1 (X))$，$dots$，$(a_(1, m) (X), dots, a_(k, m) (X), t_m(X))$が与えられたとき，秘密ベクトル$(s_1 (X),dots,s_k (X))$を求めよ
+]
 
 = 参考文献
 
