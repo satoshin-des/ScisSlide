@@ -113,7 +113,7 @@ Module-LWE問題 @LS15 $→$LWE問題の変種
 - $χ$：$FF_q$上の誤差分布
 - $vec(s_1(X), dots, s_k(X))∈ R_n^k$：fixed
 - $vec(a_(1,j) (X), dots, a_(k,j) (X)) ← R_(n,q)^k$
-- $s_j(X)∈ R_n$
+- $s_j(X) ∈ R_n$
 $ t_j (X) ≡ sum_(i=1)^k s_i (X) a_(i,j) (X) op("mod") q $ 
 
 $m$組$(a_(1,1) (X), dots, a_(k, 1) (X), t_1 (X))$，$dots$，$(a_(1, m) (X), dots, a_(k, m) (X), t_m(X))$が与えられたとき，秘密ベクトル$(s_1 (X),dots,s_k (X))$を求めよ
